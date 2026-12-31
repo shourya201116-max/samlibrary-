@@ -1,0 +1,17 @@
+{
+ " name": "Sam Library Management System",
+"short_name": "Sam Library",
+"description": "Study Hall Management, 30-Day Renewals & Billing",
+"start_url": "./",
+"display": "standalone",
+"background_color": "#f8fafc",
+"theme_color": "#4f46e5",
+"icons": [
+{
+"src": "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'112'%20fill%3D'%234f46e5'%2F%3E%3Ctext%20x%3D'50%25'%20y%3D'54%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20font-family%3D'Arial%2Csans-serif'%20font-size%3D'220'%20font-weight%3D'bold'%20fill%3D'white'%3ESL%3C%2Ftext%3E%3C%2Fsvg%3E",
+"sizes": "512x512",
+"type": "image/svg+xml",
+"purpose": "any maskable"
+}
+]
+}
